@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом tools/update_data.py. Вручную лучше не править.
 window.YUGRA_DATA = {
  "season": "2026/27",
- "updated": "19.11.2026, 21:18 (МСК)",
+ "updated": "24.11.2026, 01:41 (МСК)",
  "superliga": {
   "source": "https://competitions.russiabasket.ru/superliga/men/",
   "table": [
@@ -163,7 +163,7 @@ window.YUGRA_DATA = {
   "schedule": [
    [
     "04.12.2026",
-    "17:00",
+    "14:00",
     "Югра",
     "Барнаул"
    ],
