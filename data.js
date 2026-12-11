@@ -1,7 +1,7 @@
 // Файл создаётся автоматически скриптом tools/update_data.py. Вручную лучше не править.
 window.YUGRA_DATA = {
  "season": "2026/27",
- "updated": "07.12.2026, 21:55 (МСК)",
+ "updated": "11.12.2026, 03:57 (МСК)",
  "superliga": {
   "source": "https://competitions.russiabasket.ru/superliga/men/",
   "table": [
@@ -422,10 +422,9 @@ window.YUGRA_DATA = {
        },
        {
         "date": "10.12.2026",
-        "time": "15:00",
         "home": "Новосибирск",
         "away": "Металлург",
-        "score": null
+        "score": "78:78"
        }
       ]
      },
@@ -439,10 +438,9 @@ window.YUGRA_DATA = {
        },
        {
         "date": "10.12.2026",
-        "time": "17:00",
         "home": "Темп-СУМЗ",
         "away": "Югра",
-        "score": null
+        "score": "91:72"
        }
       ]
      },
@@ -456,10 +454,9 @@ window.YUGRA_DATA = {
        },
        {
         "date": "10.12.2026",
-        "time": "17:00",
         "home": "ЧБК",
         "away": "Динамо (Уфа)",
-        "score": null
+        "score": "79:76"
        }
       ]
      },
@@ -473,10 +470,9 @@ window.YUGRA_DATA = {
        },
        {
         "date": "10.12.2026",
-        "time": "19:00",
         "home": "Химки",
         "away": "Купол-Родники",
-        "score": null
+        "score": "106:75"
        }
       ]
      },
@@ -490,10 +486,9 @@ window.YUGRA_DATA = {
        },
        {
         "date": "10.12.2026",
-        "time": "19:00",
         "home": "Динамо (Грозный)",
         "away": "ЦСКА-2",
-        "score": null
+        "score": "64:92"
        }
       ]
      }
